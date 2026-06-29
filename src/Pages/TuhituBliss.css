@@ -1,0 +1,222 @@
+/* ==============================
+   GLOBAL PAGE WRAPPER
+================================ */
+.tuhitu-page {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #102a43;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+.tuhitu-page .hero {
+  padding: 1rem 1.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg,
+      #ecf5fd 0%,
+      #f8fbff 55%,
+      #ffffff 100%);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+}
+
+.tuhitu-page .hero h1 {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.tuhitu-page .hero h2 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  color: #043e64;
+  letter-spacing: 0.1em;
+}
+
+.tuhitu-page .hero-text {
+  margin-top: 1.5rem;
+  max-width: 720px;
+  margin-inline: auto;
+  font-size: 1.05rem;
+  color: #3a4f66;
+}
+
+.tuhitu-page .section {
+  padding: 2.5rem 1.5rem;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.tuhitu-page .section.light {
+  background: linear-gradient(150deg,
+      #d1eefa 0%,
+      #f0f9ff 50%,
+      #b9e4f5 100%);
+
+  border-radius: 28px;
+  margin-block: 1rem;
+}
+
+.tuhitu-page .section.center {
+  text-align: center;
+}
+
+.tuhitu-page h2 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.tuhitu-page p {
+  color: #3a4f66;
+  max-width: 900px;
+}
+
+.tuhitu-page ul {
+  margin: 1.25rem 0 1.5rem 1.2rem;
+}
+
+.tuhitu-page li {
+  margin-bottom: 0.6rem;
+}
+
+.tuhitu-page .highlight {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.tuhitu-page .section1 {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.tuhitu-page .inner-section p {
+  margin-bottom: 1rem;
+}
+
+.tuhitu-page .img-section img {
+  width: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+.tuhitu-page .pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.5rem;
+  margin-top: 0rem;
+}
+
+.tuhitu-page .pillar {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(16, 42, 67, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.tuhitu-page .pillar:hover {
+  box-shadow: 0 20px 45px rgba(16, 42, 67, 0.15);
+}
+
+.tuhitu-page .pillar .icon {
+  width: 64px;
+  height: 64px;
+  margin-inline: auto;
+  margin-bottom: 1.25rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #34d399, #60a5fa);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tuhitu-page .pillar h3 {
+  margin-bottom: 0.75rem;
+}
+
+/* ==============================
+   INTEGRATED CARE GRID
+================================ */
+.tuhitu-page .integrated {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+  margin-top: 2.5rem;
+}
+
+.tuhitu-page .integrated div {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-weight: 500;
+}
+
+/* ==============================
+   SPACING HELPERS
+================================ */
+.tuhitu-page .mt {
+  margin-top: 2.5rem;
+}
+
+.tuhitu-page .philosophy {
+  margin-top: 2rem;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #2563eb;
+}
+
+/* ==============================
+   PROMISE SECTION
+================================ */
+.tuhitu-page .promise-box {
+  background: linear-gradient(135deg,
+      #9cbcff,
+      #a6f5c3);
+  color: #0e0d0d;
+  padding: 4rem 3rem;
+  border-radius: 32px;
+  max-width: 900px;
+  margin-inline: auto;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.tuhitu-page .promise-box p {
+  color: #1d1e1f;
+}
+
+.tuhitu-page .promise-box .closing {
+  margin-top: 1.75rem;
+  font-weight: 600;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .tuhitu-page .section1 {
+    grid-template-columns: 1fr;
+  }
+
+  .tuhitu-page .hero h1 {
+    letter-spacing: 0.08em;
+  }
+}

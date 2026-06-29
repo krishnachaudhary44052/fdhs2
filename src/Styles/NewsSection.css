@@ -1,0 +1,364 @@
+/* --- Global Container Overrides & Theming --- */
+.insights-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: "Baskerville", "Georgia", serif;
+}
+
+/* --- Dark Top Hero Banner Area Setup --- */
+.insights-hero {
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  position: relative;
+  min-height: 400px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.insights-hero-content {
+  flex: 1;
+  max-width: 650px;
+  padding: 50px 0 50px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 10;
+}
+
+.back-home-link {
+  color: #cccccc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.insights-main-title {
+  font-size: 64px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.insights-subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #dddddd;
+  font-family: -apple-system, sans-serif;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.insights-socials {
+  display: flex;
+  gap: 24px;
+  font-family: -apple-system, sans-serif;
+}
+
+.social-item {
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.insights-hero-image-wrapper {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 1;
+}
+
+.insights-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.glowing-orb-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 65% 50%, rgba(162, 32, 242, 0.35) 0%, rgba(0,0,0,0.85) 75%);
+  z-index: 2;
+}
+
+/* --- Core Sidebar Tab & Page Layout Layout --- */
+.insights-feed-layout {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 60px;
+}
+
+.insights-sidebar {
+  border-right: 1px solid #e0e0e0;
+}
+
+.sidebar-nav-list {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 80px; /* Aligns neatly down screen when scrolling */
+}
+
+.sidebar-tab-btn {
+  background: none;
+  border: none;
+  border-bottom: 1px solid #e6e6e6;
+  text-align: left;
+  padding: 18px 20px;
+  font-family: -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #002244;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-tab-btn:hover, .sidebar-tab-btn.active {
+  color: #0056b3;
+  background-color: #f8fafc;
+}
+
+.sidebar-tab-btn.active {
+  font-weight: 600;
+  border-right: 4px solid #0056b3;
+}
+
+/* --- Smooth Scrolling Section Adjustments --- */
+.feed-content-section {
+  padding-bottom: 60px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.scroll-margin-adjust {
+  scroll-margin-top: 100px; /* Keeps element headers from being cut off at the top viewport */
+}
+
+.section-header-label {
+  font-family: -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #111111;
+  margin-bottom: 30px;
+}
+
+/* --- Replicating Layout Variant Components --- */
+
+/* Featured Cards Layout */
+.featured-article-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.featured-image-wrapper img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+
+.content-type-tag {
+  font-family: -apple-system, sans-serif;
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.featured-title, .editorial-title {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.blue-arrow {
+  color: #0056b3;
+}
+
+/* Newsletter Row Layout */
+.newsletter-row-box {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.newsletter-graphic-abstract {
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+  min-height: 220px;
+  position: relative;
+}
+
+/* Abstract rings simulation pattern inside newsletter asset */
+.abstract-curves-pattern {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 8px solid #ffffff;
+  border-radius: 50%;
+  top: 20%;
+  left: -20px;
+  opacity: 0.4;
+}
+
+.newsletter-signup-action {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.newsletter-headline {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.newsletter-sub {
+  font-family: -apple-system, sans-serif;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.input-inline-group {
+  display: flex;
+  max-width: 420px;
+}
+
+.newsletter-email-field {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+}
+
+.newsletter-submit-btn {
+  background-color: #0056b3;
+  color: #ffffff;
+  border: none;
+  padding: 0 24px;
+  cursor: pointer;
+  font-family: -apple-system, sans-serif;
+  font-weight: 600;
+}
+
+/* Author Cards (Interviews) Layout */
+.horizontal-author-card {
+  display: flex;
+  gap: 30px;
+  padding: 24px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.author-circle-avatar {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+}
+
+/* Card Drop Shadow Highlight Elevations */
+.elevation-highlight {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  background: #ffffff;
+  border-radius: 4px;
+}
+
+/* Books Grid Section Layout */
+.books-horizontal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.book-item-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.book-mock-cover {
+  width: 140px;
+  height: 200px;
+  margin: 0 auto 20px auto;
+  box-shadow: 5px 10px 20px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.yellow-theme { background-color: #f59e0b; color: #111; }
+.blue-theme { background-color: #0284c7; }
+.dark-theme { background-color: #1e293b; }
+
+.book-card-title {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* McKinsey Institutes Dark Theme Area styling */
+.deep-navy-theme-block {
+  background-color: #001f3f;
+  color: #ffffff;
+  padding: 40px;
+  border-radius: 4px;
+}
+
+.light-text { color: #ffffff !important; }
+
+.institutes-three-column-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.institute-card-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.focal-white-card {
+  background-color: #ffffff;
+  color: #000000 !important;
+}
+
+.pad-box { padding: 15px; }
+.dark-text { color: #111111 !important; }
+
+.standard-font { font-family: -apple-system, sans-serif !important; }
